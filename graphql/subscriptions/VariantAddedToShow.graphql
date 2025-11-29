@@ -1,0 +1,5 @@
+subscription VariantAddedToShow($showId: ID!) {
+  variantAddedToShow(showId: $showId) {
+    ...FeaturedShowCard
+  }
+}

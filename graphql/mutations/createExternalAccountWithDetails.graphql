@@ -1,0 +1,10 @@
+mutation createExternalAccountWithDetails($input: CreateExternalAccountWithDetailsInput!) {
+  createExternalAccountWithDetails(input: $input) {
+    externalAccount {
+      ...ExternalAccount
+    }
+    errors {
+      ...Error
+    }
+  }
+}

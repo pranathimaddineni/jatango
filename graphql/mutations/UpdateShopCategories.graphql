@@ -1,0 +1,8 @@
+mutation UpdateShopCategories($input: UpdateShopCategoriesInput!) {
+  updateShopCategories(input: $input) {
+    shopShoppingCategory {
+      shopId
+      shoppingCategoryId
+    }
+  }
+}

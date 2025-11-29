@@ -1,0 +1,10 @@
+mutation SelectCheckoutShipmentShippingRate($input: SelectCheckoutShipmentShippingRateInput!) {
+  selectCheckoutShipmentShippingRate(input: $input) {
+    checkout {
+      ...Checkout
+    }
+    errors {
+      ...Error
+    }
+  }
+}

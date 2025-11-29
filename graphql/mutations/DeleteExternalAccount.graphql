@@ -1,0 +1,10 @@
+# import ExternalAccount from '../fragments/ExternalAccount.graphql'
+# import ExternalAccountError from '../fragments/ExternalAccountError.graphql'
+
+mutation DeleteExternalAccount($input: DeleteExternalAccountInput!) {
+  deleteExternalAccount(input: $input) {
+    externalAccount {
+      ...ExternalAccount
+    }
+  }
+}

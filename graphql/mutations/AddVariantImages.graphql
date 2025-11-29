@@ -1,0 +1,7 @@
+mutation AddVariantImages($input: AddVariantImagesInput!) {
+  addVariantImages(input: $input) {
+    variantImages {
+      ...VariantImage
+    }
+  }
+}

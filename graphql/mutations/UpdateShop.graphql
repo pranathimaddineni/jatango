@@ -1,0 +1,7 @@
+mutation UpdateShop($input: UpdateShopInput!) {
+  updateShop(input: $input) {
+    shop {
+      ...Shop
+    }
+  }
+}

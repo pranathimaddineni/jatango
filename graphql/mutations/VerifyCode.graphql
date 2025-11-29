@@ -1,0 +1,8 @@
+mutation VerifyCode($input: VerifyCodeInput!) {
+  verifyCode(input: $input) {
+    phoneNumberVerificationResponse {
+      message
+      success
+    }
+  }
+}

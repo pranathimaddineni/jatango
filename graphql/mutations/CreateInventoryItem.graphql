@@ -1,0 +1,12 @@
+mutation CreateInventoryItem($input: CreateInventoryItemInput!) {
+  createInventoryItem(input: $input) {
+    inventoryItem {
+      ...InventoryItem
+    }
+    errors {
+      ... on Error {
+        message
+      }
+    }
+  }
+}

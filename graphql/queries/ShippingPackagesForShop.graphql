@@ -1,0 +1,58 @@
+query shippingPackagesForShop($shopId: ID!) {
+  shippingPackagesForShop(shopId: $shopId) {
+    userPackages {
+      id
+      shippingProviderObjectId
+      name
+      packageType
+      description
+      weight {
+        value
+        unit
+      }
+      dimensions {
+        length
+        width
+        height
+        unit
+      }
+    }
+    carrierPackages {
+      id
+      name
+      tag
+      imageUrl
+      packageType
+      dimensions {
+        length
+        width
+        height
+        unit
+      }
+      maxDimensions {
+        length
+        width
+        height
+        unit
+      }
+      minDimensions {
+        length
+        width
+        height
+        unit
+      }
+      maxGirthAndLength {
+        value
+        unit
+      }
+      maxWeight {
+        value
+        unit
+      }
+      minWeight {
+        value
+        unit
+      }
+    }
+  }
+}

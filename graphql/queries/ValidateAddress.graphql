@@ -1,0 +1,17 @@
+query ValidateAddress($address: AddressInput!) {
+  validateAddress(address: $address) {
+    status
+    address {
+      ...Address
+    }
+    matchedAddress {
+      ...Address
+    }
+    errors {
+      message
+      code
+      field
+    }
+    modified
+  }
+}

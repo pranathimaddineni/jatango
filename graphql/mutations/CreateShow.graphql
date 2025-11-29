@@ -1,0 +1,13 @@
+# import Show from '../fragments/Show.graphql'
+# import ShowError from '../fragments/ShowError.graphql'
+
+mutation CreateShow($input: CreateShowInput!) {
+  createShow(input: $input) {
+    show {
+      ...Show
+    }
+    errors {
+      ...Error
+    }
+  }
+}

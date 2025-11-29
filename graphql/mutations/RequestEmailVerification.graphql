@@ -1,0 +1,8 @@
+mutation RequestEmailVerification($input: RequestEmailVerificationInput!) {
+  requestEmailVerification(input: $input) {
+    emailVerificationResponse {
+      message
+      success
+    }
+  }
+}

@@ -1,0 +1,5 @@
+query Payment($id: ID!) {
+  payment(id: $id) {
+    ...Payment
+  }
+}

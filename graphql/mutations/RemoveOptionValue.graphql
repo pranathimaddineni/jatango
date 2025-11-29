@@ -1,0 +1,7 @@
+mutation RemoveOptionValue($input: RemoveOptionValueInput!) {
+  removeOptionValue(input: $input) {
+    optionValue {
+      ...OptionValue
+    }
+  }
+}

@@ -1,0 +1,11 @@
+fragment CartItemCustomization on CartItemCustomization {
+  customizationOptionId
+  customizationOption {
+    id
+    name
+    required
+  }
+  cartItemId
+  index
+  value
+}

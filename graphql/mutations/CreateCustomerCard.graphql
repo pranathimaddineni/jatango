@@ -1,0 +1,7 @@
+mutation CreateCustomerCard($input: CreateCustomerCardInput!) {
+  createCustomerCard(input: $input) {
+    customerCard {
+      ...CustomerPaymentMethod
+    }
+  }
+}

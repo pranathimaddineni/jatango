@@ -1,0 +1,7 @@
+# import Shop from '../fragments/Shop.graphql'
+
+query ShopBySlug($slug: String!) {
+  shopBySlug(slug: $slug) {
+    ...Shop
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "setupPayments": {
+    "title": "Setup payments",
+    "description": "Setup Jatango Payments to begin accepting payments online and receiving payouts.",
+    "actions": {
+      "setup": "Setup Payments",
+      "continue": "Continue Setup"
+    }
+  },
+  "welcome": {
+    "title": "Welcome to",
+    "subtitle": "Let’s take a few moments to finish setting up your shop.",
+    "description": "Once all these tasks are complete, you will be ready to go live and start selling on Jatango."
+  }
+}

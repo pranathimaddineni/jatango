@@ -1,0 +1,7 @@
+mutation DeleteProductImage($input: DeleteProductImageInput!) {
+  deleteProductImage(input: $input) {
+    productImage {
+      ...ProductImage
+    }
+  }
+}

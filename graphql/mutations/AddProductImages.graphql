@@ -1,0 +1,7 @@
+mutation AddProductImages($input: AddProductImagesInput!) {
+  addProductImages(input: $input) {
+    productImages {
+      ...ProductImage
+    }
+  }
+}

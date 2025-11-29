@@ -1,0 +1,7 @@
+mutation DeleteCustomerAddress($input: DeleteCustomerAddressInput!) {
+  deleteCustomerAddress(input: $input) {
+    customerAddress {
+      ...CustomerAddress
+    }
+  }
+}

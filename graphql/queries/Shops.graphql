@@ -1,0 +1,13 @@
+query Shops($first: Int = 10, $cursor: String) {
+  shops(first: $first, after: $cursor, order: { name: DESC }) {
+    edges {
+      node {
+        ...Shop
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

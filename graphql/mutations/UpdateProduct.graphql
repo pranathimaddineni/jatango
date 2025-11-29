@@ -1,0 +1,13 @@
+# import ProductDetails from '../fragments/ProductDetails.graphql'
+# import ProductError from '../fragments/ProductError.graphql'
+
+mutation UpdateProduct($input: UpdateProductInput!) {
+  updateProduct(input: $input) {
+    product {
+      ...ProductDetails
+    }
+    errors {
+      ...Error
+    }
+  }
+}

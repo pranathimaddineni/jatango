@@ -1,0 +1,14 @@
+fragment CheckoutShipmentLineItem on CheckoutShipmentLineItem {
+  id
+  checkoutLineItemId
+  quantity
+  checkoutLineItem {
+    ...CheckoutLineItem
+  }
+  taxableAmount {
+    ...Money
+  }
+  taxCollectable {
+    ...Money
+  }
+}

@@ -1,0 +1,5 @@
+query FbBusinessAccountByShop($shopId: ID!) {
+  fbBusinessAccountByShop(shopId: $shopId) {
+    ...FbBusinessAccount
+  }
+}

@@ -1,0 +1,13 @@
+query ViewerCheckoutsByShopSlug($shopSlug: String!, $first: Int = 10, $cursor: String) {
+  viewerCheckoutsByShopSlug(shopSlug: $shopSlug, first: $first, after: $cursor) {
+    edges {
+      node {
+        ...Checkout
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

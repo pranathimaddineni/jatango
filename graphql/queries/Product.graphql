@@ -1,0 +1,7 @@
+# import ProductDetails from '../fragments/ProductDetails.graphql'
+
+query Product($id: ID!) {
+  product(id: $id) {
+    ...ProductDetails
+  }
+}

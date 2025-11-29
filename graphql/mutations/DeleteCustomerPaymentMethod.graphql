@@ -1,0 +1,7 @@
+mutation DeleteCustomerPaymentMethod($input: DeleteCustomerPaymentMethodInput!) {
+  deleteCustomerPaymentMethod(input: $input) {
+    customerPaymentMethod {
+      ...CustomerPaymentMethod
+    }
+  }
+}

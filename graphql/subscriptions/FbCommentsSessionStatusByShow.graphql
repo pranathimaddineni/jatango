@@ -1,0 +1,8 @@
+subscription FbCommentsStatusByShow($showId: ID!) {
+  fbCommentsSessionStatusByShow(showId: $showId) {
+    sessionId
+    status
+    error
+    message
+  }
+}

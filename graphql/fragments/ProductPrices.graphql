@@ -1,0 +1,7 @@
+fragment ProductPrices on ProductPrices {
+  maxPrice
+  minPrice
+  maxRetailPrice
+  minRetailPrice
+  currency
+}

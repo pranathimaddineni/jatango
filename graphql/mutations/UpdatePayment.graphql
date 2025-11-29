@@ -1,0 +1,10 @@
+mutation UpdatePayment($input: UpdatePaymentInput!) {
+  updatePayment(input: $input) {
+    payment {
+      ...Payment
+    }
+    errors {
+      ...Error
+    }
+  }
+}

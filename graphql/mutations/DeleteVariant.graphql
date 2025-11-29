@@ -1,0 +1,7 @@
+mutation DeleteVariant($input: DeleteVariantInput!) {
+  deleteVariant(input: $input) {
+    variant {
+      ...Variant
+    }
+  }
+}

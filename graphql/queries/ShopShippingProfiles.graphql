@@ -1,0 +1,13 @@
+query ShopShippingProfiles($shopId: ID!) {
+  shippingProfilesByShop(shopId: $shopId) {
+    edges {
+      node {
+        ...ShippingProfile
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

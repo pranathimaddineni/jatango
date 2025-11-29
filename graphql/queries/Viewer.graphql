@@ -1,0 +1,7 @@
+# import User from '../fragments/User.graphql'
+
+query Viewer {
+  viewer {
+    ...User
+  }
+}

@@ -1,0 +1,24 @@
+fragment OrderLineItem on OrderLineItem {
+  id
+  shopOrderId
+  currentQuantity
+  quantity
+  sku
+  name
+  unitPrice {
+    ...Money
+  }
+  variant {
+    ...VariantDetails
+  }
+  customizations {
+    nodes {
+      customizationOption {
+        id
+        name
+        required
+      }
+      ...OrderLineItemCustomization
+    }
+  }
+}

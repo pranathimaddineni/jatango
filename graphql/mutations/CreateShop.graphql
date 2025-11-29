@@ -1,0 +1,13 @@
+# import Shop from '../fragments/Shop.graphql'
+# import ShopError from '../fragments/ShopError.graphql'
+
+mutation CreateShop($input: CreateShopInput!) {
+  createShop(input: $input) {
+    shop {
+      ...Shop
+    }
+    errors {
+      ...Error
+    }
+  }
+}

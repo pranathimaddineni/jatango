@@ -1,0 +1,16 @@
+query InventoryItemsByBarcode($shopId: ID!, $barcode: Barcode!, $first: Int = 10, $cursor: String) {
+  inventoryItemsByBarcode(shopId: $shopId, barcode: $barcode, first: $first, after: $cursor) {
+    nodes {
+      id
+      product {
+        ...Product
+      }
+      variant {
+        ...Variant
+      }
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

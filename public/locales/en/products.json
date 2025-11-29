@@ -1,0 +1,111 @@
+{
+  "headings": {
+    "create": "Add a product",
+    "update": "Edit product",
+    "delete": "Delete a product",
+    "scan": "Scan a barcode"
+  },
+  "actions": {
+    "next": "Next",
+    "save": "Save",
+    "publish": "Publish",
+    "another": "Add another"
+  },
+  "steps": {
+    "details": "Photos",
+    "inventory": "Inventory",
+    "shipping": "Shipping"
+  },
+  "dialogs": {
+    "discard": {
+      "title": "Discard Product",
+      "content": "Are you sure you want to discard this product? All changes will be lost.",
+      "actions": {
+        "cancel": "Cancel",
+        "discard": "Discard"
+      }
+    }
+  },
+  "fields": {
+    "images": {
+      "cover": "Add a cover photo",
+      "add": "Add a photo",
+      "remove": "Remove a photo"
+    },
+    "name": {
+      "label": "Product name *",
+      "placeholder": "Enter a product name"
+    },
+    "slug": {
+      "label": "URL Slug",
+      "placeholder": "Enter a URL slug",
+      "errors": {
+        "invalid": "Invalid URL slug \"{{shopSlug}}/{{slug}}\".",
+        "exists": "A product with the slug \"{{shopSlug}}/{{slug}}\" already exists, please choose a different slug."
+      }
+    },
+    "category": {
+      "label": "Category *",
+      "placeholder": "Select a category"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Describe the product"
+    },
+    "price": {
+      "label": "Price *",
+      "placeholder": "0.00"
+    },
+    "retailPrice": {
+      "label": "Retail Price",
+      "placeholder": "0.00"
+    },
+    "weight": {
+      "label": "Weight *"
+    },
+    "cost": {
+      "label": "Cost"
+    },
+    "quantity": {
+      "label": "Quantity in stock",
+      "placeholder": "0"
+    },
+    "maxReservable": {
+      "label": "Max per customer",
+      "placeholder": "0"
+    },
+    "barcode": {
+      "label": "Barcode",
+      "placeholder": "Enter a valid Barcode",
+      "errors": {
+        "invalid": "Invalid barcode.",
+        "exists": "A product with the barcode \"{{barcode}}\" already exists, please enter a different barcode."
+      }
+    },
+    "sku": {
+      "label": "SKU (Stock Keeping Unit)",
+      "placeholder": "Enter a SKU",
+      "errors": {
+        "exists": "A product with the SKU \"{{sku}}\" already exists, please choose a different SKU."
+      }
+    },
+    "automaticShipping": {
+      "label": "Automatically estimate shipping",
+      "help": "Estimate the cost of shipping based on the weight of the product, destination, and carrier."
+    },
+    "fixedShipping": {
+      "label": "Set a fixed shipping rate",
+      "placeholder": "0.00",
+      "help": "Fixed shipping rates are always constant."
+    },
+    "shippingProfile": {
+      "label": "Use a custom shipping profile",
+      "placeholder": "Select a shipping profile",
+      "help": "Setup shipping profiles in your shop settings to calculate shipping prices by zone, price, or weight."
+    },
+    "location": {
+      "label": "Product location",
+      "placeholder": "Select a product location"
+    }
+  }
+}

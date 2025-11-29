@@ -1,0 +1,19 @@
+mutation CreateOrderFromCheckoutPos($input: CreateOrderFromCheckoutPosInput!) {
+  createOrderFromCheckoutPos(input: $input) {
+    order {
+      ...OrderDetails
+      orderShipments {
+        nodes {
+          ...OrderShipment
+        }
+      }
+    }
+    errors {
+      ...Error
+      ... on PaymentError {
+        errorCode
+        cardDeclineCode
+      }
+    }
+  }
+}

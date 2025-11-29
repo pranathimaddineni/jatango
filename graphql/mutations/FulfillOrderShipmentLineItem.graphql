@@ -1,0 +1,15 @@
+mutation FulfillOrderShipmentLineItem($input: FulfillOrderShipmentLineItemInput!) {
+  fulfillOrderShipmentLineItem(input: $input) {
+    orderShipmentLineItem {
+      ...OrderShipmentLineItem
+      orderShipment {
+        shopOrder {
+          ...ShopOrder
+        }
+      }
+    }
+    errors {
+      ...Error
+    }
+  }
+}

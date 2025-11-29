@@ -1,0 +1,10 @@
+mutation addVariantToCartPOS($input: AddVariantToCartPOSInput!) {
+  addVariantToCartPOS(input: $input) {
+    cartItem {
+      ...CartItem
+    }
+    errors {
+      ...Error
+    }
+  }
+}

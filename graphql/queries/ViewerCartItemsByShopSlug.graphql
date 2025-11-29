@@ -1,0 +1,10 @@
+query ViewerCartItemsByShopSlug($shopSlug: String!) {
+  viewerCartItemsByShopSlug(shopSlug: $shopSlug, first: 100) {
+    nodes {
+      ...CartItem
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

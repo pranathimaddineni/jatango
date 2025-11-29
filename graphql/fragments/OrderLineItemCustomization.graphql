@@ -1,0 +1,6 @@
+fragment OrderLineItemCustomization on OrderLineItemCustomization {
+  orderLineItemId
+  customizationOptionId
+  index
+  value
+}

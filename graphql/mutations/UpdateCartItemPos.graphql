@@ -1,0 +1,10 @@
+mutation UpdateCartItemPos($input: UpdateCartItemPosInput!) {
+  updateCartItemPos(input: $input) {
+    cartItem {
+      ...CartItem
+    }
+    errors {
+      ...Error
+    }
+  }
+}

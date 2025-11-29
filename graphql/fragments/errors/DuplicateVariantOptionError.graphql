@@ -1,0 +1,4 @@
+fragment DuplicateVariantOptionError on DuplicateVariantOptionError {
+  ...Error
+  variantOptionId
+}

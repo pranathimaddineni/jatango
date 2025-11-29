@@ -1,0 +1,5 @@
+query CheckShopSlug($slug: String!) {
+  shopBySlug(slug: $slug) {
+    id
+  }
+}

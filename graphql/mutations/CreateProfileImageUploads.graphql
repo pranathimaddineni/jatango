@@ -1,0 +1,15 @@
+mutation CreateProfileImageUploads($input: CreateProfileImageUploadsInput!) {
+  createProfileImageUploads(input: $input) {
+    profileImageUploads {
+      filename
+      profileImageId
+      uploadUrl
+      focusRegion {
+        height
+        width
+        x
+        y
+      }
+    }
+  }
+}

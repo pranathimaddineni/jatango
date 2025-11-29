@@ -1,0 +1,59 @@
+fragment ShopOrder on ShopOrder {
+  id
+  orderId
+  customerId
+  email
+  phone
+  customerId
+  currency
+  status
+  fulfilledAt
+  canceledAt
+  email
+  phone
+  showId
+  order {
+    id
+    orderNumber
+  }
+  customer {
+    ...Customer
+  }
+  shop {
+    ...Shop
+  }
+  show {
+    ...Show
+  }
+  refundedTotal {
+    ...Money
+  }
+  salesTaxTotal {
+    ...Money
+  }
+  currentSalesTaxTotal {
+    ...Money
+  }
+  shippingTotal {
+    ...Money
+  }
+  subtotal {
+    ...Money
+  }
+  currentSubtotal {
+    ...Money
+  }
+  total {
+    ...Money
+  }
+  currentTotal {
+    ...Money
+  }
+  createdAt
+  updatedAt
+  shopPayments {
+    nodes {
+      status
+    }
+  }
+}

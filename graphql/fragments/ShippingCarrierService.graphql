@@ -1,0 +1,8 @@
+fragment ShippingCarrierService on ShippingCarrierService {
+  id
+  name
+  domestic
+  description
+  international
+  logoUrl
+}

@@ -1,0 +1,5 @@
+query InventoryItem($id: ID!) {
+  inventoryItem(id: $id) {
+    ...InventoryItem
+  }
+}

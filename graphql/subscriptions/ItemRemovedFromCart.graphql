@@ -1,0 +1,5 @@
+subscription ItemRemovedFromCart($cartId: ID!) {
+  itemRemovedFromCart(cartId: $cartId) {
+    id
+  }
+}

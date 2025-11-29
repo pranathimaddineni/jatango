@@ -1,0 +1,17 @@
+query ViewerIdentities {
+viewer {
+id
+name
+email
+photoUrl
+createdAt
+updatedAt
+identities {
+userId
+provider
+accessToken
+social
+refreshToken
+}
+}
+}

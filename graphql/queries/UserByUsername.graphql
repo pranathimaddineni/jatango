@@ -1,0 +1,5 @@
+query UserByUsername($userName: String!) {
+  userByUsername(userName: $userName) {
+    id
+  }
+}

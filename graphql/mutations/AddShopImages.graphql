@@ -1,0 +1,10 @@
+mutation AddShopImages($input: AddShopImagesInput!) {
+  addShopImages (input: $input) {
+     shopImages {
+      id      
+      imageId
+      isProfileImage
+      isCoverPhoto
+    }
+  }
+}

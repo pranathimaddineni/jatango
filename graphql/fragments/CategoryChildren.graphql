@@ -1,0 +1,15 @@
+fragment CategoryChildren on Category {
+  ...Category
+  children {
+    ...Category
+    children {
+      ...Category
+      children {
+        ...Category
+        children {
+          ...Category
+        }
+      }
+    }
+  }
+}

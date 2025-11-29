@@ -1,0 +1,6 @@
+fragment CheckoutLineItemCustomization on CheckoutLineItemCustomization {
+  checkoutLineItemId
+  customizationOptionId
+  index
+  value
+}

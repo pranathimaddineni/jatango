@@ -1,0 +1,13 @@
+# import Shop from '../fragments/Shop.graphql'
+# import User from '../fragments/User.graphql'
+
+query ViewerShops {
+  viewer {
+    ...User
+    shops {
+      nodes {
+        ...Shop
+      }
+    }
+  }
+}

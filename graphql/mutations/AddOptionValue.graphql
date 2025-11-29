@@ -1,0 +1,7 @@
+mutation AddOptionValue($input: AddOptionValueInput!) {
+  addOptionValue(input: $input) {
+    optionValue {
+      ...OptionValue
+    }
+  }
+}

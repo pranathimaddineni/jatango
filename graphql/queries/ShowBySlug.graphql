@@ -1,0 +1,19 @@
+query ShowBySlug($shopSlug: String!, $showSlug: String!, $first: Int = 5, $cursor: String) {
+  showBySlug(shopSlug: $shopSlug, showSlug: $showSlug) {
+    ...Show
+    featuredShowCard {
+      ...FeaturedShowCard
+    }
+    showCards(first: $first, after: $cursor, order: { createdAt: DESC }) {
+      edges {
+        node {
+          ...ShowCard
+        }
+        cursor
+      }
+      pageInfo {
+        ...PageInfo
+      }
+    }
+  }
+}

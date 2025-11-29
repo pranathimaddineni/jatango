@@ -1,0 +1,5 @@
+subscription ItemAddedToCartByUserAndShop($userId: ID!, $shopId: ID!) {
+  itemAddedToCartByUserAndShop(userId: $userId, shopId: $shopId) {
+    ...CartItem
+  }
+}

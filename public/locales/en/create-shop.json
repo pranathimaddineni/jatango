@@ -1,0 +1,90 @@
+{
+  "headings": {
+    "initialTitle": "Create a Shop",
+    "initialDescription": "Let’s take a moment to get your shop setup.",
+    "detailsTitle": "Add your business information.",
+    "detailsDescription": "This information will be used as your business information for shipping estimates, payments and customers.\n\nYou can always change this later."
+  },
+  "fields": {
+    "name": {
+      "label": "Shop name",
+      "placeholder": "Shop name",
+      "errors": {
+        "required": "A shop name is required.",
+        "maxLength": "A shop name may not be longer than 200 characters."
+      }
+    },
+    "slug": {
+      "label": "Shop URL",
+      "placeholder": "Shop URL",
+      "prefix": "jatango.com/",
+      "errors": {
+        "required": "You must provide a URL so customers can find your shop.",
+        "maxLength": "Shop URLs cannot be longer than 20 characters."
+      }
+    },
+    "contactEmail": {
+      "label": "Contact email",
+      "placeholder": "johndoe@email.com",
+      "errors": {
+        "required": "A contact email address is required.",
+        "invalid": "Invalid email address."
+      }
+    },
+    "phone": {
+      "label": "Phone number",
+      "placeholder": "(123) 456-1234",
+      "errors": {
+        "required": "A contact phone number is required.",
+        "invalid": "Invalid phone number."
+      }
+    },
+    "line1": {
+      "label": "Address",
+      "placeholder": "1234 Jatango Way",
+      "errors": {
+        "required": "You must provide an address.",
+        "invalid": "Invalid address."
+      }
+    },
+    "line2": {
+      "label": "Apt, suite, etc."
+    },
+    "locality": {
+      "label": "City",
+      "placeholder": "Somewhere",
+      "errors": {
+        "required": "You must enter a city."
+      }
+    },
+    "subdivision": {
+      "label": "State",
+      "placeholder": "Select a state",
+      "errors": {
+        "required": "You must select a state."
+      }
+    },
+    "postalCode": {
+      "label": "ZIP Code",
+      "placeholder": "12345",
+      "errors": {
+        "required": "You must enter a ZIP code."
+      }
+    },
+    "registeredBusiness": {
+      "label": "I have a registered business."
+    },
+    "legalBusinessName": {
+      "label": "Legal business name",
+      "placeholder": "My Business, LLC.",
+      "hint": "Please enter your legal business name above. When registering as a business, you must provide an EIN (Employer Identification Number) or a SSN used for business tax purposes to enable payments.",
+      "errors": {
+        "required": "You must enter your legal business name exactly as it appears on tax forms."
+      }
+    }
+  },
+  "actions": {
+    "submitInitial": "Get Started",
+    "submitDetails": "Let's Go"
+  }
+}

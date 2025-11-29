@@ -1,0 +1,9 @@
+query TotalShopSales($shopId: ID!) {
+  shop(id: $shopId) {
+    id
+    totalShopSales {
+      amount
+      currency
+    }
+  }
+}

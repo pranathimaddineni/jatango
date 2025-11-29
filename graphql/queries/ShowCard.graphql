@@ -1,0 +1,5 @@
+query ShowCard($id: ID!) {
+  showCard(id: $id) {
+    ...ShowCard
+  }
+}

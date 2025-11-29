@@ -1,0 +1,7 @@
+mutation CreateImageUploads($input: CreateImageUploadsInput!) {
+  createImageUploads(input: $input) {
+    imageUploads {
+      ...ImageUpload
+    }
+  }
+}

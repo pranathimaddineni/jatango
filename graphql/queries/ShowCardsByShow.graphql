@@ -1,0 +1,13 @@
+query ShowCardsByShow($showId: ID!, $first: Int = 10, $cursor: String) {
+  showCardsByShow(showId: $showId, first: $first, after: $cursor, order: { createdAt: DESC }) {
+    edges {
+      node {
+        ...ShowCard
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

@@ -1,0 +1,10 @@
+query SellerCategories($first: Int = 100, $cursor: String) {
+  sellerCategories(first: $first, after: $cursor) {
+    nodes {
+      id
+      name
+      description
+      slug
+    }
+  }
+}

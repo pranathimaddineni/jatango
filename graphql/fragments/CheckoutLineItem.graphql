@@ -1,0 +1,23 @@
+fragment CheckoutLineItem on CheckoutLineItem {
+  id
+  cartItemId
+  checkoutId
+  variantId
+  variant {
+    ...VariantDetails
+  }
+  totalQuantity
+  unitPrice {
+    ...Money
+  }
+  customizations {
+    nodes {
+      customizationOption {
+        id
+        name
+        required
+      }
+      ...CheckoutLineItemCustomization
+    }
+  }
+}

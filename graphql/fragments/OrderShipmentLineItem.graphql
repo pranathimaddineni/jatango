@@ -1,0 +1,14 @@
+fragment OrderShipmentLineItem on OrderShipmentLineItem {
+  id
+  orderLineItemId
+  orderShipmentId
+  fulfilledQuantity
+  totalQuantity
+  orderLineItem {
+    ...OrderLineItem
+  }
+  orderShipment {
+    id
+    shopOrderId
+  }
+}

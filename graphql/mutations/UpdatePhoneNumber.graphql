@@ -1,0 +1,8 @@
+mutation UpdatePhoneNumber($input: UpdatePhoneInput!) {
+  updatePhone(input: $input) {
+    phoneNumberVerificationResponse {
+      message
+      success
+    }
+  }
+}

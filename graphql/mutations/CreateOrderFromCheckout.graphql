@@ -1,0 +1,14 @@
+mutation CreateOrderFromCheckout($input: CreateOrderFromCheckoutInput!) {
+  createOrderFromCheckout(input: $input) {
+    order {
+      ...OrderDetails
+    }
+    errors {
+      ...Error
+      ... on PaymentError {
+        errorCode
+        cardDeclineCode
+      }
+    }
+  }
+}

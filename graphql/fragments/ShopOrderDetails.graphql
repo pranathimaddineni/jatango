@@ -1,0 +1,108 @@
+fragment ShopOrderDetails on ShopOrder {
+  ...ShopOrder
+  orderLineItems {
+    nodes {
+      ...OrderLineItem
+    }
+  }
+  orderShipments {
+    nodes {
+      ...OrderShipment
+    }
+  }
+  orderPackages(order: { createdAt: ASC }) {
+    nodes {
+      id
+      status
+      shippingLabelPriceMoney {
+        amount
+        currency
+      }
+      orderFulfilmentLineItems {
+        id
+        status
+        orderLineItemId
+        quantity
+        createdAt
+        updatedAt
+        orderId
+        shopOrderId
+        orderShipmentLineItemId
+        order {
+          id
+        }
+        shopOrder {
+          id
+        }
+        orderLineItem {
+          ...OrderLineItem
+        }
+      }
+      shopOrderId
+      estimatedDeliveryDate
+      orderId
+      shippingProvider
+      currency
+      shippingLabelUrl
+      deliveryDays
+      packingSlipUrl
+
+      shippingCarrierPackage {
+        packageType
+        id
+        dimensions {
+          length
+          width
+          height
+          unit
+        }
+        name
+      }
+      shippingUserPackage {
+        id
+        shippingProviderObjectId
+        dimensions {
+          length
+          width
+          height
+          unit
+        }
+        name
+      }
+      primaryWeight {
+        value
+        unit
+      }
+      secondaryWeight {
+        value
+        unit
+      }
+      totalWeight {
+        value
+        unit
+      }
+    }
+  }
+  orderFulfilmentlineItems {
+    nodes {
+      id
+      status
+      orderLineItemId
+      quantity
+      createdAt
+      updatedAt
+      orderId
+      shopOrderId
+      orderShipmentLineItemId
+      order {
+        id
+      }
+      shopOrder {
+        id
+      }
+      orderLineItem {
+        ...OrderLineItem
+      }
+    }
+  }
+}

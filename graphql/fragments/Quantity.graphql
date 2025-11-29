@@ -1,0 +1,5 @@
+fragment Quantity on Quantity {
+  total
+  available
+  reserved
+}

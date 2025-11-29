@@ -1,0 +1,5 @@
+query FbCommentsSessionByShow($showId: ID!) {
+  fbCommentsSessionByShow(showId: $showId) {
+    ...FbCommentsSession
+  }
+}

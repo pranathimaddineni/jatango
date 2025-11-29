@@ -1,0 +1,13 @@
+query TaxCategoriesByCategory($categoryId: ID!) {
+  taxCategoriesByCategory(categoryId: $categoryId) {
+    edges {
+      node {
+        ...TaxCategory
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# import ShowCard from '../fragments/ShowCard.graphql'
+# import ShowError from '../fragments/ShowError.graphql'
+
+
+mutation AddVariantCardToShow($input: AddVariantCardToShowInput!) {
+  addVariantCardToShow(input: $input) {
+    variantShowCard {
+      ...FeaturedShowCard
+    }
+    errors {
+      ...Error
+    }
+  }
+}

@@ -1,0 +1,10 @@
+fragment ProductImage on ProductImage {
+  id
+  default
+  order
+  productId
+  imageId
+  image {
+    ...Image
+  }
+}

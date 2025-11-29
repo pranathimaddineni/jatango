@@ -1,0 +1,13 @@
+fragment ShowCard on ShowCard {
+  id
+  showId
+  createdAt
+  updatedAt
+  ... on VariantShowCard {
+    variantId
+    number
+    variant {
+      ...VariantDetails
+    }
+  }
+}

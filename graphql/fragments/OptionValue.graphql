@@ -1,0 +1,24 @@
+fragment OptionValue on OptionValue {
+  id
+  label
+  order
+  optionId
+  option {
+    id
+    name
+    required
+    productId
+    order
+    ... on CustomizationOption {
+      enableEmojis
+      enableLetters
+      enableNumbers
+      maxLength
+      minLength
+      uppercaseOnly
+    }
+  }
+  ... on ColorOptionValue {
+    color
+  }
+}

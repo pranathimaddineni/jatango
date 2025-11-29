@@ -1,0 +1,10 @@
+fragment ShippingMethod on ShippingMethod {
+  id
+  name
+  description
+  shippingRateId
+  shippingZoneId
+  shippingRate {
+    ...ShippingRate
+  }
+}

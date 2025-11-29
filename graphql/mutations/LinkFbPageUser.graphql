@@ -1,0 +1,15 @@
+mutation LinkFbPageUser($commentId: ID!) {
+  linkFbPageUser(input: { commentId: $commentId }) {
+    fbPageUser {
+      pageScopedUserId
+      userId
+      pageId
+      businessAccountId
+    }
+    errors {
+      ... on Error {
+        message
+      }
+    }
+  }
+}

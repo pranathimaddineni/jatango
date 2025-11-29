@@ -1,0 +1,8 @@
+mutation ArchiveProductVariant($input: ArchiveProductVariantInput!) {
+  archiveProductVariant(input: $input) {
+    variant {
+      id
+      archived
+    }
+  }
+}

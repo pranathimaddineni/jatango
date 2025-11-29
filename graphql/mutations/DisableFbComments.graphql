@@ -1,0 +1,7 @@
+mutation DisableFbComments($input: DisableFbCommentsInput!) {
+  disableFbComments(input: $input) {
+    fbCommentsSession {
+      ...FbCommentsSession
+    }
+  }
+}

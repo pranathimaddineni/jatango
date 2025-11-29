@@ -1,0 +1,16 @@
+fragment CustomerPaymentMethod on CustomerPaymentMethod {
+  id
+  customerId
+  createdAt
+  setupSecret
+  status
+  ...on CustomerCard {
+    name
+    brand
+    country
+    funding
+    expMonth
+    expYear
+    last4
+  }
+}

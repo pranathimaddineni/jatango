@@ -1,0 +1,35 @@
+{
+  "headings": {
+    "select": "Select a category"
+  },
+  "tree": {
+    "clothing-and-shoes": {
+      "name": "Clothing & Shoes",
+      "women": {
+        "name": "Women's Clothing",
+        "tops-and-tees": {
+          "name": "Tops & Tees"
+        }
+      }
+    },
+    "art-and-collectibles": {
+      "name": "Art & Collectibles"
+    },
+    "beauty-and-wellness": {
+      "name": "Beauty & Wellness"
+    },
+    "books-and-magazines": {
+      "name": "Books & Magazines"
+    },
+    "home-and-living": {
+      "name": "Home & Living"
+    },
+    "jewlery-and-accessories": {
+      "name": "Jewlery & Accessories"
+    },
+    "toys-and-entertainment": {
+      "name": "Toys & Entertainment"
+    }
+  },
+  "other": "Other"
+}

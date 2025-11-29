@@ -1,0 +1,10 @@
+mutation UpdatePackage($input: UpdatePackageInput!) {
+  updatePackage(input: $input) {
+    orderPackage {
+      id
+    }
+    errors {
+      ...Error
+    }
+  }
+}

@@ -1,0 +1,35 @@
+fragment Option on Option {
+  id
+  name
+  required
+  productId
+  order
+  ... on CustomizationOption {
+    enableEmojis
+    enableLetters
+    enableNumbers
+    maxLength
+    minLength
+    uppercaseOnly
+    cartItemCustomizations {
+      nodes {
+        cartItemId
+      }
+    }
+    checkoutLineItemCustomizations {
+      nodes {
+        checkoutLineItemId
+      }
+    }
+    orderLineItemCustomizations {
+      nodes {
+        orderLineItemId
+      }
+    }
+  }
+  optionValues {
+    nodes {
+      ...OptionValue
+    }
+  }
+}

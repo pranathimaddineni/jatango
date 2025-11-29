@@ -1,0 +1,9 @@
+# import PaymentAccount from '../fragments/PaymentAccount.graphql'
+
+query ShopPaymentAccounts($shopId: ID!) {
+  paymentAccountsByShop(shopId: $shopId) {
+    nodes {
+      ...PaymentAccount
+    }
+  }
+}

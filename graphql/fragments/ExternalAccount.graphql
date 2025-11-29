@@ -1,0 +1,14 @@
+fragment ExternalAccount on ExternalAccount {
+  id
+  last4
+  country
+  currency
+  defaultForCurrency
+  paymentAccountId
+  paymentProvider
+  ... on BankAccountExternalAccount {
+    bankName
+    routingNumber
+    status
+  }
+}

@@ -1,0 +1,76 @@
+mutation PurchaseShippingLabel($input: PurchaseShippingLabelInput!) {
+  purchaseShippingLabel(input: $input) {
+    shopOrder {
+      status
+      shopId
+      orderLineItems {
+        nodes {
+          id
+        }
+      }
+      orderPackages {
+        nodes {
+          id
+          status
+          orderFulfilmentLineItems {
+            id
+            status
+            quantity
+          }
+          shopOrderId
+          estimatedDeliveryDate
+          orderId
+          shippingProvider
+          currency
+          shippingLabelUrl
+          deliveryDays
+          packingSlipUrl
+          shippingUserPackage {
+            id
+            shippingProviderObjectId
+            dimensions {
+              length
+              width
+              height
+              unit
+            }
+            name
+          }
+
+          shippingCarrierPackage {
+            id
+            dimensions {
+              length
+              width
+              height
+              unit
+            }
+            name
+          }
+          primaryWeight {
+            value
+            unit
+          }
+          secondaryWeight {
+            value
+            unit
+          }
+          totalWeight {
+            value
+            unit
+          }
+        }
+      }
+      orderFulfilmentlineItems {
+        nodes {
+          id
+          quantity
+          status
+          orderShipmentLineItemId
+          orderLineItemId
+          orderPackageId
+        }
+      }
+    }
+  }
+}

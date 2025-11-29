@@ -1,0 +1,13 @@
+fragment CheckoutShippingRate on CheckoutShippingRate {
+  id
+  checkoutShipmentId
+  deliveryDays
+  estimatedDeliveryDate
+  price {
+    ...Money
+  }
+  shippingMethodId
+  shippingMethod {
+    ...ShippingMethod
+  }
+}

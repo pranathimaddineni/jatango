@@ -1,0 +1,12 @@
+fragment FeaturedShowCard on ShowCard {
+  ...ShowCard
+  ... on VariantShowCard {
+    number
+    variant {
+      ...VariantDetails
+      product {
+        ...ProductDetails
+      }
+    }
+  }
+}

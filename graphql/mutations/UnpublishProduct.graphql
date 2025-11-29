@@ -1,0 +1,13 @@
+# import ProductDetails from '../fragments/ProductDetails.graphql'
+# import ProductError from '../fragments/ProductError.graphql'
+
+mutation UnpublishProduct($input: UnpublishProductInput!) {
+  unpublishProduct(input: $input) {
+    product {
+      ...ProductDetails
+    }
+    errors {
+      ...Error
+    }
+  }
+}

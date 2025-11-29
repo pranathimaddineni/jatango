@@ -1,0 +1,12 @@
+mutation UpdateCartItem($input: UpdateCartItemInput!) {
+  updateCartItem(input: $input) {
+    cartItem {
+      ...CartItem
+    }
+    errors {
+      ...Error
+    }
+  }
+}
+
+

@@ -1,0 +1,11 @@
+mutation CaptureOrUpdateUserDemographic($input: CaptureOrUpdateUserDemographicInput!) {
+  captureOrUpdateUserDemographic(input: $input) {
+    userDemographic {
+      id
+      gender
+      dateOfBirth
+      userId
+      zipCode
+    }
+  }
+}

@@ -1,0 +1,16 @@
+fragment FbCommentsSession on FbCommentsSession {
+  id
+  pageId
+  shopId
+  showId
+  liveId
+  status
+  lastUpdatedAt
+  businessAccountId
+  error
+  message
+  live {
+    id
+    description
+  }
+}

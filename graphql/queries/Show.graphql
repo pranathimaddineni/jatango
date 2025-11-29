@@ -1,0 +1,19 @@
+query Show($id: ID!, $first: Int = 5, $cursor: String) {
+  show(id: $id) {
+    ...Show
+    featuredShowCard {
+      ...FeaturedShowCard
+    }
+    showCards(first: $first, after: $cursor) {
+      edges {
+        node {
+          ...ShowCard
+        }
+        cursor
+      }
+      pageInfo {
+        ...PageInfo
+      }
+    }
+  }
+}

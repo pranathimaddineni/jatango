@@ -1,0 +1,15 @@
+mutation UnfulfillOrderShipmentLineItem($input: UnfulfillOrderShipmentLineItemInput!) {
+  unfulfillOrderShipmentLineItem(input: $input) {
+    orderShipmentLineItem {
+      ...OrderShipmentLineItem
+      orderShipment {
+        shopOrder {
+          ...ShopOrder
+        }
+      }
+    }
+    errors {
+      ...Error
+    }
+  }
+}

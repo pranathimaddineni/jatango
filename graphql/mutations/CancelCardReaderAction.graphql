@@ -1,0 +1,7 @@
+mutation CancelCardReaderAction($input: CancelCardReaderActionInput!) {
+  cancelCardReaderAction(input: $input) {
+    payment {
+        ...Payment
+    }
+  }
+}

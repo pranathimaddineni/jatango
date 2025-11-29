@@ -1,0 +1,3 @@
+fragment Error on Error {
+  message
+}

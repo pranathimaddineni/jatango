@@ -1,0 +1,6 @@
+fragment PaymentAccountLink on PaymentAccountLink {
+  createdAt
+  expiresAt
+  type
+  url
+}

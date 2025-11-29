@@ -1,0 +1,5 @@
+fragment ShippingCarrierPackage on ShippingCarrierPackage {
+  id
+  name
+  description
+}

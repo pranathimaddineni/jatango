@@ -1,0 +1,7 @@
+fragment Customer on Customer {
+  id
+  email
+  name
+  phone
+  createdAt
+}

@@ -1,0 +1,10 @@
+query ShoppingSubcategoriesByIds($categoryIds: [ID!]!) {
+  shoppingSubcategoriesByIds(categoryIds: $categoryIds) {
+    id
+    name
+    shoppingCategory {
+      id
+      name
+    }
+  }
+}

@@ -1,0 +1,23 @@
+fragment ShippingRate on ShippingRate {
+  id
+  shopId
+  ...on CarrierShippingRate {
+    defaultShippingCarrierPackageId
+    defaultShippingCarrierPackage {
+      ...ShippingCarrierPackage
+    }
+    shippingCarrierServiceId
+    shippingCarrierService {
+      ...ShippingCarrierService
+    }
+    handlingFee {
+      ...Money
+    }
+    handlingFeePercent
+  }
+  ...on FixedShippingRate {
+    price {
+      ...Money
+    }
+  }
+}

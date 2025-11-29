@@ -1,0 +1,14 @@
+# import PaymentAccount from '../fragments/PaymentAccount.graphql'
+# import PaymentAccountLink from '../fragments/PaymentAccountLink.graphql'
+# import PaymentAccountError from '../fragments/PaymentAccountError.graphql'
+
+mutation CreatePaymentAccount($input: CreatePaymentAccountInput!) {
+  createPaymentAccount(input: $input) {
+    paymentAccount {
+      ...PaymentAccount
+    }
+    errors {
+      ...Error
+    }
+  }
+}

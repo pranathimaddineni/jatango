@@ -1,0 +1,32 @@
+{
+  "title": "Jatango",
+  "welcome": "Welcome to Jatango, {{name}}",
+  "units": {
+    "weight": {
+      "pounds": {
+        "short": "lb",
+        "short_plural": "lbs",
+        "long": "Pound",
+        "long_plural": "Pounds"
+      },
+      "kilograms": {
+        "short": "kg",
+        "short_plural": "kg",
+        "long": "Kilogram",
+        "long_plural": "Kilograms"
+      },
+      "ounces": {
+        "short": "oz",
+        "short_plural": "oz",
+        "long": "Ounce",
+        "long_plural": "Ounces"
+      },
+      "grams": {
+        "short": "g",
+        "short_plural": "g",
+        "long": "Gram",
+        "long_plural": "Grams"
+      }
+    }
+  }
+}

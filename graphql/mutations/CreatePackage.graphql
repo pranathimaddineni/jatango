@@ -1,0 +1,42 @@
+mutation CreatePackage($input: CreatePackageInput!) {
+  createPackage(input: $input) {
+    orderPackage {
+      id
+      status
+      orderFulfilmentLineItems {
+        id
+      }
+      shopOrderId
+      estimatedDeliveryDate
+      orderId
+      shippingProvider
+      currency
+      shippingLabelUrl
+      deliveryDays
+      packingSlipUrl
+
+      shippingCarrierPackage {
+        id
+        dimensions {
+          length
+          width
+          height
+          unit
+        }
+        name
+      }
+      primaryWeight {
+        value
+        unit
+      }
+      secondaryWeight {
+        value
+        unit
+      }
+      totalWeight {
+        value
+        unit
+      }
+    }
+  }
+}

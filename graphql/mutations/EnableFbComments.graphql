@@ -1,0 +1,10 @@
+mutation EnableFbComments($input: EnableFbCommentsInput!) {
+  enableFbComments(input: $input) {
+    fbCommentsSession {
+      ...FbCommentsSession
+    }
+    errors {
+      ...Error
+    }
+  }
+}

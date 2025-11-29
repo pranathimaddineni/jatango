@@ -1,0 +1,10 @@
+# import InventoryItem from '../fragments/InventoryItem.graphql'
+# import InventoryError from '../fragments/InventoryError.graphql'
+
+mutation UpdateInventoryItem($input: UpdateInventoryItemInput!) {
+  updateInventoryItem(input: $input) {
+    inventoryItem {
+      ...InventoryItem
+    }
+  }
+}

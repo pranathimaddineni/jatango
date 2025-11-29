@@ -1,0 +1,5 @@
+query Order($orderId: ID!) {
+  order(id: $orderId) {
+    ...OrderDetails
+  }
+}

@@ -1,0 +1,9 @@
+# import ExternalAccount from '../fragments/ExternalAccount.graphql'
+
+query ExternalAccountsByPaymentAccount($paymentAccountId: ID!) {
+  externalAccountsByPaymentAccount(paymentAccountId: $paymentAccountId) {
+    nodes {
+      ...ExternalAccount
+    }
+  }
+}

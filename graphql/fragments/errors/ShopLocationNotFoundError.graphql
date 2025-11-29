@@ -1,0 +1,4 @@
+fragment ShopLocationNotFoundError on ShopLocationNotFoundError {
+  ...Error
+  shopLocationId
+}

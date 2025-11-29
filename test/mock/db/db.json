@@ -1,0 +1,20 @@
+{
+    "orders": [
+        {
+            "id": 1,
+            "payments": {
+                "id": 1,
+                "status": "FAILED"
+
+            }
+        },
+        {
+            "id": 2,
+            "payments": {
+                "id": 2,
+                "status": "SUCCEEDED"
+                
+            }
+        }
+    ]
+}

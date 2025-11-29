@@ -1,0 +1,8 @@
+query CartsByCustomer($customerId: ID!) {
+  cartsByCustomer(customerId: $customerId) {
+    nodes {
+      id
+      shopId
+    }
+  }
+}

@@ -1,0 +1,13 @@
+query SearchTaxCategories($query: String!, $cursor: String) {
+  searchTaxCategories(first: 25, query: $query, after: $cursor) {
+    edges {
+      node {
+        ...TaxCategory
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# import Variant from '../fragments/Variant.graphql'
+# import VariantError from '../fragments/VariantError.graphql'
+
+mutation UpdateVariant($input: UpdateVariantInput!) {
+  updateVariant(input: $input) {
+    variant {
+      ...Variant
+    }
+    errors {
+      ...Error
+    }
+  }
+}

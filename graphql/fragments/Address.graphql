@@ -1,0 +1,13 @@
+fragment Address on Address {
+  name
+  companyName
+  phone
+  line1
+  line2
+  line3
+  cityLocality
+  stateProvince
+  postalCode
+  countryCode
+  formatted
+}

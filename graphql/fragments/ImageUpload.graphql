@@ -1,0 +1,5 @@
+fragment ImageUpload on ImageUpload {
+  imageId
+  filename
+  uploadUrl
+}

@@ -1,0 +1,19 @@
+query SearchShopOrdersByShop($shopId: ID!, $query: String!, $first: Int = 15, $cursor: String) {
+  searchShopOrdersByShop(
+    shopId: $shopId
+    query: $query
+    order: { createdAt: DESC }
+    first: $first
+    after: $cursor
+  ) {
+    edges {
+      node {
+        ...ShopOrder
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

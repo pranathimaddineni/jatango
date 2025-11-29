@@ -1,0 +1,15 @@
+# import ExternalAccount from '../fragments/ExternalAccount.graphql'
+
+fragment PaymentAccount on PaymentAccount {
+  id
+  paymentProvider
+  providerAccountId
+  status
+  payoutsEnabled
+  shopId
+  externalAccounts {
+    nodes {
+      ...ExternalAccount
+    }
+  }
+}

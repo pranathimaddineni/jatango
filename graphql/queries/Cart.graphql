@@ -1,0 +1,9 @@
+query Cart($cartId: ID!) {
+  cart(id: $cartId) {
+    cartItems {
+      nodes {
+        ...CartItem
+      }
+    }
+  }
+}

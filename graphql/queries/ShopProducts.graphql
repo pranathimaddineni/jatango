@@ -1,0 +1,16 @@
+# import Product from '../fragments/Product.graphql'
+# import PageInfo from '../fragments/PageInfo.graphql'
+
+query ShopProducts($shopId: ID!, $first: Int = 10, $cursor: String) {
+  productsByShop(shopId: $shopId, first: $first, after: $cursor, order: [{ createdAt: DESC }]) {
+    edges {
+      node {
+        ...Product
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

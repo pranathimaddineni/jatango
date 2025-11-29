@@ -1,0 +1,8 @@
+subscription InventoryItemQuantityChanged($inventoryItemId: ID!) {
+  inventoryItemQuantityChanged(inventoryItemId: $inventoryItemId) {
+    inventoryItemId
+    quantity {
+      ...Quantity
+    }
+  }
+}

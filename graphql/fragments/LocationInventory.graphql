@@ -1,0 +1,11 @@
+fragment LocationInventory on LocationInventory {
+  id
+  inventoryItemId
+  shopLocationId
+  quantity {
+    ...Quantity
+  }
+  stockLocation {
+    ...StockLocation
+  }
+}

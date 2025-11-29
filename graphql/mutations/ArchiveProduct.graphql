@@ -1,0 +1,7 @@
+mutation ArchiveProduct($input: ArchiveProductInput!) {
+  archiveProduct(input: $input) {
+    product {
+      ...Product
+    }
+  }
+}

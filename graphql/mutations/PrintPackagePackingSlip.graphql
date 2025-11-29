@@ -1,0 +1,10 @@
+ mutation PrintPackagePackingSlip($input:PrintPackagePackingSlipInput!){
+    printPackagePackingSlip(input: $input) {
+      orderPackage {
+        id
+        packingSlipUrl
+        packingSlipUrlExpiry
+        shippoOrderId
+      }
+    }
+  }

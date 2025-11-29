@@ -1,0 +1,7 @@
+mutation MarkShopOrderAsFulfilled($input: MarkShopOrderAsFulfilledInput!) {
+  markShopOrderAsFulfilled(input: $input) {
+    shopOrder {
+      ...ShopOrder
+    }
+  }
+}

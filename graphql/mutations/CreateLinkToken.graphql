@@ -1,0 +1,5 @@
+mutation CreateLinkToken($input: CreateLinkTokenInput!) {
+  createLinkToken(input: $input) {
+    string
+  }
+}

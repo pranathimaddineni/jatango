@@ -1,0 +1,7 @@
+mutation UpdateCartItemCustomization($input: UpdateCartItemCustomizationInput!) {
+  updateCartItemCustomization(input: $input) {
+    cartItemCustomization {
+      ...CartItemCustomization
+    }
+  }
+}

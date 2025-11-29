@@ -1,0 +1,13 @@
+query ShopShows($shopId: ID!, $first: Int = 10, $cursor: String) {
+  showsByShop(shopId: $shopId, first: $first, after: $cursor, order: { createdAt: DESC }) {
+    edges {
+      node {
+        ...Show
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

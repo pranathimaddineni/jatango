@@ -1,0 +1,7 @@
+mutation MarkShopOrderAsPicked($input: MarkShopOrderAsPickedInput!) {
+  markShopOrderAsPicked(input: $input) {
+    shopOrder {
+      ...ShopOrder
+    }
+  }
+}

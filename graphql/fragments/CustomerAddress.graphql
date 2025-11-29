@@ -1,0 +1,10 @@
+fragment CustomerAddress on CustomerAddress {
+  id
+  customerId
+  createdAt
+  updatedAt
+  default
+  address {
+    ...Address
+  }
+}

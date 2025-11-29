@@ -1,0 +1,25 @@
+{
+    "shopSlug": "sais-shop",
+    "orderId": "mAtpYmEdUkuAWYeFiHhBgQ",
+    "referenceNumber": "#1900",
+    "orderFulfilmentlineItems": {
+      "nodes": [
+        {
+          "id": "line-item-1",
+          "quantity": 2,
+          "status": "PENDING"
+        },
+        {
+          "id": "line-item-2",
+          "quantity": 3,
+          "status": "PENDING"
+        },
+        {
+          "id": "line-item-3",
+          "quantity": 1,
+          "status": "PICKED"
+        }
+      ]
+    }
+  }
+  

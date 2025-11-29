@@ -1,0 +1,8 @@
+mutation UpdateEmailAddress($input: UpdateEmailAddressInput!) {
+  updateEmailAddress(input: $input) {
+    updateEmailAddressResponse {
+      success
+      message
+    }
+  }
+}

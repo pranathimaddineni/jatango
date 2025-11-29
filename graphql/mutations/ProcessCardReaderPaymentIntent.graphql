@@ -1,0 +1,7 @@
+mutation ProcessCardReaderPaymentIntent($input: ProcessCardReaderPaymentIntentInput!) {
+  processCardReaderPaymentIntent(input: $input) {
+    order {
+      ...Order
+    }
+  }
+}

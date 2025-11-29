@@ -1,0 +1,9 @@
+mutation SendVerificationCode($input: SendVerificationCodeInput!) {
+  sendVerificationCode(input: $input) {
+    phoneNumberVerificationResponse {
+      message
+      success
+      __typename
+    }
+  }
+}

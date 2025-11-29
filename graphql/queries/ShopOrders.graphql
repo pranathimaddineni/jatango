@@ -1,0 +1,13 @@
+query ShopOrders($shopId: ID!, $first: Int = 10, $cursor: String) {
+  shopOrdersByShop(shopId: $shopId, first: $first, after: $cursor) {
+    edges {
+      node {
+        ...ShopOrder
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

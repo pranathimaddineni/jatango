@@ -1,0 +1,28 @@
+# import Money from './Money.graphql'
+# import Weight from './Weight.graphql'
+# import Dimensions from './Dimensions.graphql'
+# import LocationInventory from './LocationInventory.graphql'
+# import InventoryItemStock from './Quantity.graphql'
+
+fragment InventoryItem on InventoryItem {
+  id
+  barcode
+  sku
+  maxReservable
+  variantId
+  productId
+  cost {
+    ...Money
+  }
+  weight {
+    ...Weight
+  }
+  dimensions {
+    ...Dimensions
+  }
+  quantity {
+    ...Quantity
+  }
+  createdAt
+  updatedAt
+}

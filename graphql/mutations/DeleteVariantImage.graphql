@@ -1,0 +1,7 @@
+mutation DeleteVariantImage($input: DeleteVariantImageInput!) {
+  deleteVariantImage(input: $input) {
+    variantImage {
+      ...VariantImage
+    }
+  }
+}

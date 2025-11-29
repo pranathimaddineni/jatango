@@ -1,0 +1,6 @@
+fragment Dimensions on Dimensions {
+  height
+  length
+  width
+  unit
+}

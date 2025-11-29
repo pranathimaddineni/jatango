@@ -1,0 +1,10 @@
+fragment Location on ShopLocation {
+  id
+  name
+  shopId
+  default
+  archived
+  address {
+    ...Address
+  }
+}

@@ -1,0 +1,7 @@
+fragment StockLocation on StockLocation {
+  storageLocationType1
+  storageLocationType2
+  storageLocation2
+  storageLocation1
+  zone
+}

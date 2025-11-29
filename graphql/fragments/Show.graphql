@@ -1,0 +1,72 @@
+fragment Show on Show {
+  id
+  name
+  description
+  shopId
+  slug
+  start
+  end
+  startedAt
+  endedAt
+  createdAt
+  updatedAt
+  commission
+  inviteAccepted
+  affiliateShopId
+  affiliateEarnings {
+    ...Money
+  }
+  totalSales {
+    ...Money
+  }
+  processingFeesTotal {
+    amount
+    currency
+  }
+  jatangoFeesTotal {
+    amount
+    currency
+  }
+  salesTaxTotal {
+    amount
+    currency
+  }
+  shippingTotal {
+    amount
+    currency
+  }
+  shop {
+    ...Shop
+  }
+  shopOrders {
+    nodes {
+      id
+      orderId
+      orderLineItems {
+        nodes {
+          quantity
+        }
+      }
+    }
+  }
+  affiliateShop {
+    ...Shop
+  }
+  shopOrders {
+    nodes {
+      id
+      customer {
+        name
+      }
+      currency
+      status
+      createdAt
+      order {
+        orderNumber
+        total {
+          amount
+        }
+      }
+    }
+  }
+}

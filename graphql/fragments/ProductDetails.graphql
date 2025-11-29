@@ -1,0 +1,24 @@
+fragment ProductDetails on Product {
+  ...Product
+  shop {
+    ...Shop
+  }
+  options {
+    nodes {
+      ...Option
+    }
+  }
+  defaultVariant {
+    ...VariantDetails
+  }
+  variants(first: 100) {
+    nodes {
+      ...VariantDetails
+    }
+  }
+  productImages(first: 4) {
+    nodes {
+      ...ProductImage
+    }
+  }
+}

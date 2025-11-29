@@ -1,0 +1,10 @@
+mutation CreateCheckoutFromCartPos($input: CreateCheckoutFromCartPosInput!) {
+  createCheckoutFromCartPos(input: $input) {
+    checkout {
+      ...Checkout
+    }
+    errors {
+      ...Error
+    }
+  }
+}

@@ -1,0 +1,14 @@
+fragment Image on Image {
+  id
+  originalSrc
+  thumbnailSrc
+  croppedSrc: transformedSrc(width: 512, height: 512)
+  height
+  width
+  focusRegion {
+    x
+    y
+    height
+    width
+  }
+}

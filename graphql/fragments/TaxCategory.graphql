@@ -1,0 +1,5 @@
+fragment TaxCategory on TaxCategory {
+  id
+  name
+  description
+}

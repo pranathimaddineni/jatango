@@ -1,0 +1,7 @@
+mutation CancelOrder($input: CancelOrderInput!) {
+  cancelOrder(input: $input) {
+    order {
+      ...OrderDetails
+    }
+  }
+}

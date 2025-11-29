@@ -1,0 +1,12 @@
+mutation ConnectFbBusinessAccount($accountInput: ConnectFbBusinessAccountInput!) {
+  connectFbBusinessAccount(input: $accountInput) {
+    fbBusinessAccount {
+    ...FbBusinessAccount
+    }
+    errors {
+    ... on Error {
+        message
+      }
+    }
+  }
+}

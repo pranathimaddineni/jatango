@@ -1,0 +1,10 @@
+# import Variant from '../fragments/Variant.graphql'
+
+query DefaultVariant($productId: ID!) {
+  product(id: $productId) {
+    id
+    defaultVariant {
+      ...Variant
+    }
+  }
+}

@@ -1,0 +1,20 @@
+mutation CreateCustomPackage($input: CreateCustomPackageInput!) {
+  createCustomPackage(input: $input) {
+    shippingUserPackage {
+      id
+      name
+      packageType
+      description
+      weight {
+        value
+        unit
+      }
+      dimensions {
+        length
+        width
+        height
+        unit
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+fragment VariantImage on VariantImage {
+  id
+  default
+  order
+  variantId
+  imageId
+  image {
+    ...Image
+  }
+}

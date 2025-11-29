@@ -1,0 +1,7 @@
+mutation UpdateImage($input: UpdateImageInput!) {
+  updateImage(input: $input) {
+    image {
+      ...Image
+    }
+  }
+}

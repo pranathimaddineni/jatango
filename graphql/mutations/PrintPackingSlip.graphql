@@ -1,0 +1,86 @@
+mutation PrintPackingSlip($input:PrintPackingSlipInput!){
+    printPackingSlip(input: $input) {
+      shopOrder {
+      status
+      shopId
+      orderLineItems {
+        nodes{
+          id
+          quantity
+          status
+        }
+      }
+      orderPackages {
+        nodes{
+          id
+          status
+          orderFulfilmentLineItems{
+            id
+            status
+            quantity
+          }
+          shopOrderId
+           estimatedDeliveryDate
+            orderId
+             shippingProvider
+              currency
+              shipmentTrackingId
+               shippingLabelUrl
+           deliveryDays
+            packingSlipUrl            
+            shippingUserPackage  {
+               id
+               shippingProviderObjectId
+                dimensions {
+                  length
+                   width
+                    height
+                     unit
+                }
+                 name
+            }
+           
+            shippingCarrierPackage {
+               id
+                dimensions {
+                  length
+                   width
+                    height
+                     unit
+                }
+                 name
+            }
+            primaryWeight {
+              value
+               unit
+            }
+            secondaryWeight {
+              value
+               unit
+            }
+          totalWeight {
+            value
+             unit
+          }
+             
+        }
+      }
+     orderFulfilmentlineItems {
+       nodes{
+         id
+         quantity
+         status
+         orderShipmentLineItemId
+         orderLineItemId
+         orderPackageId
+         
+       }
+     }
+     packingSlipUrl
+     packingSlipUrlExpiry
+     shippoOrderId
+     
+     
+    }
+    }
+  }

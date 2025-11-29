@@ -1,0 +1,19 @@
+mutation ShipmentRates($input: ShipmentRatesInput!) {
+  shipmentRates(input: $input) {
+    rate {
+      amount
+      providerImage75
+      providerImage200
+      estimatedDays
+      currency
+      objectId
+      servicelevel {
+        name
+        extendedToken
+      }
+    }
+    errors {
+      ...Error
+    }
+  }
+}

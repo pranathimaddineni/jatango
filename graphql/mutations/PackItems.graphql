@@ -1,0 +1,8 @@
+mutation PackItems($input: PackItemsInput!) {
+  packItems(input: $input) {
+    orderPackage {
+      id
+      status
+    }
+  }
+}

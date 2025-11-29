@@ -1,0 +1,18 @@
+fragment CustomerDetails on Customer {
+  ...Customer
+  customerAddresses {
+    nodes {
+      ...CustomerAddress
+    }
+  }
+  customerPaymentMethods(filter: { status: { eq: VERIFIED } }) {
+    nodes {
+      ...CustomerPaymentMethod
+    }
+  }
+  checkouts {
+    nodes {
+      ...Checkout
+    }
+  }
+}

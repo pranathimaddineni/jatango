@@ -1,0 +1,13 @@
+# import ExternalAccount from '../fragments/ExternalAccount.graphql'
+# import ExternalAccountError from '../fragments/ExternalAccountError.graphql'
+
+mutation CreateExternalAccount($input: CreateExternalAccountInput!) {
+  createExternalAccount(input: $input) {
+    externalAccount {
+      ...ExternalAccount
+    }
+    errors {
+      ...Error
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# import LocationInventory from '../fragments/LocationInventory.graphql'
+# import InventoryError from '../fragments/InventoryError.graphql'
+# import InventoryItemStock from '../fragments/Quantity.graphql'
+
+mutation UpdateLocationInventory($input: UpdateLocationInventoryInput!) {
+  updateLocationInventory(input: $input) {
+    locationInventory {
+      ...LocationInventory
+      inventoryItem {
+        id
+        quantity {
+          ...Quantity
+        }
+        product {
+          id
+          quantity {
+            ...Quantity
+          }
+        }
+        variant {
+          id
+          quantity {
+            ...Quantity
+          }
+        }
+      }
+    }
+    errors {
+      ...Error
+    }
+  }
+}

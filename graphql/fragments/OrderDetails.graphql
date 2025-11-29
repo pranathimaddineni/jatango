@@ -1,0 +1,36 @@
+fragment OrderDetails on Order {
+  ...Order
+  shopOrders {
+    nodes {
+      ...ShopOrder
+    }
+  }
+  orderShipments {
+    nodes {
+      ...OrderShipment
+    }
+  }
+  orderShipments {
+    nodes {
+      ...OrderShipment
+    }
+  }
+  orderLineItems {
+    nodes {
+      ...OrderLineItem
+    }
+  }
+  payments {
+    nodes {
+      ...Payment
+      ... on CashPayment {
+        amountPaid {
+          amount
+        }
+        changeDue {
+          amount
+        }
+      }
+    }
+  }
+}

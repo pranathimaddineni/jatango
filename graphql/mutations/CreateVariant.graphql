@@ -1,0 +1,15 @@
+# import Variant from '../fragments/Variant.graphql'
+# import VariantError from '../fragments/VariantError.graphql'
+
+mutation CreateVariant($input: CreateVariantInput!) {
+  createVariant(input: $input) {
+    variant {
+      ...Variant
+    }
+    errors {
+      ...Error
+      ...ShopLocationNotFoundError
+      ...DuplicateVariantOptionError
+    }
+  }
+}

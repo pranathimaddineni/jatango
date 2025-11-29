@@ -1,0 +1,5 @@
+query CustomerPaymentMethod($id: ID!) {
+  customerPaymentMethod(id: $id) {
+    ...CustomerPaymentMethod
+  }
+}

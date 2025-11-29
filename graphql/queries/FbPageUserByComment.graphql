@@ -1,0 +1,8 @@
+query FbPageUserByComment($commentId: ID!) {
+  fbPageUserByComment(commentId: $commentId) {
+    userId
+    pageId
+    businessAccountId
+    pageScopedUserId
+  }
+}

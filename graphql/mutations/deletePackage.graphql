@@ -1,0 +1,14 @@
+mutation DeletePackage($input: DeletePackageInput!) {
+  deletePackage(input: $input) {
+    shopOrder {
+      orderPackages {
+        nodes {
+          id
+          orderFulfilmentLineItems {
+            id
+          }
+        }
+      }
+    }
+  }
+}

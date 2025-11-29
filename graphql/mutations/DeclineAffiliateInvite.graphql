@@ -1,0 +1,10 @@
+mutation DeclineAffiliateInvite($input: DeclineAffiliateInviteInput!) {
+  declineAffiliateInvite(input: $input) {
+    show {
+      ...Show
+    }
+    errors {
+      ...Error
+    }
+  }
+}

@@ -1,0 +1,7 @@
+mutation UpdateUserNames($input: UpdateUserNamesInput!) {
+  updateUserNames(input: $input) {
+    user {
+      username
+    }
+  }
+}

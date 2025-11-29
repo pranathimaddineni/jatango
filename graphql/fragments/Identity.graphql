@@ -1,0 +1,7 @@
+fragment Identity on Identity {
+  provider
+  userId
+  social
+  accessToken
+  refreshToken
+}

@@ -1,0 +1,22 @@
+{
+  "pages": {
+    "home": "Home",
+    "shows": "Shows",
+    "products": "Products",
+    "orders": "Orders",
+    "account": "Account",
+    "shops": "Shops"
+  },
+  "actions": {
+    "add": "Add",
+    "search": "Search",
+    "scan": "Scan",
+    "account": "My Account",
+    "cart": "Cart"
+  },
+  "addActions": {
+    "show": "Create show",
+    "product": "Create product",
+    "cancel": "Cancel"
+  }
+}

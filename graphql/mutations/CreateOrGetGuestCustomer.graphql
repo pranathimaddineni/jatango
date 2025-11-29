@@ -1,0 +1,7 @@
+mutation CreateOrGetGuestCustomer($input: CreateOrGetGuestCustomerInput!) {
+  createOrGetGuestCustomer(input: $input) {
+    customer {
+      ...Customer
+    }
+  }
+}

@@ -1,0 +1,46 @@
+fragment CheckoutShipment on CheckoutShipment {
+  id
+  checkoutId
+  sourceShopLocationId
+  selectedCheckoutShippingRateId
+  shop {
+    ...Shop
+  }
+  total {
+    ...Money
+  }
+  subtotal {
+    ...Money
+  }
+  shippingTotal {
+    ...Money
+  }
+  taxCollectable {
+    ...Money
+  }
+  shippingTax {
+    ...Money
+  }
+  selectedCheckoutShippingRate {
+    ...CheckoutShippingRate
+  }
+  sourceShopLocation {
+    ...Location
+  }
+  checkoutShipmentLineItems(first: 100) {
+    edges {
+      node {
+        ...CheckoutShipmentLineItem
+      }
+      cursor
+    }
+  }
+  checkoutShippingRates {
+    edges {
+      node {
+        ...CheckoutShippingRate
+      }
+      cursor
+    }
+  }
+}

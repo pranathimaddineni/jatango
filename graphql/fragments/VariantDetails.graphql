@@ -1,0 +1,19 @@
+fragment VariantDetails on Variant {
+  ...Variant
+  product {
+    ...Product
+  }
+  variantImages(first: 4) {
+    nodes {
+      ...VariantImage
+    }
+  }
+  inventoryItem {
+    ...InventoryItem
+    locationInventories {
+      nodes {
+        ...LocationInventory
+      }
+    }
+  }
+}

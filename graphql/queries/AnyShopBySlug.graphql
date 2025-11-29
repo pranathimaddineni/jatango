@@ -1,0 +1,5 @@
+query AnyShopBySlug($slug: String!) {
+  anyShopBySlug(slug: $slug) {
+     ...Shop
+  }
+}

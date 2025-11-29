@@ -1,0 +1,7 @@
+mutation RemoveVariantOptionValue($input: RemoveVariantOptionValueInput!) {
+  removeVariantOptionValue(input: $input) {
+    variant {
+      ...Variant
+    }
+  }
+}

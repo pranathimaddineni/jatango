@@ -1,0 +1,9 @@
+query SellerSubCategories($input: [ID!]!) {
+  sellerSubCategories(categoryIds: $input) {
+    name
+    categories {
+      id
+      name
+    }
+  }
+}

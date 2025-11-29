@@ -1,0 +1,5 @@
+query UserById($userId: ID!) {
+  user(id: $userId) {
+    ...User
+  }
+}

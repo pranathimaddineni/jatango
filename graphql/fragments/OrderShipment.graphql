@@ -1,0 +1,24 @@
+fragment OrderShipment on OrderShipment {
+  id
+  shopOrderId
+  deliveryDays
+  estimatedDeliveryDate
+  shippingPrice {
+    ...Money
+  }
+  sourceShopLocationId
+  sourceAddress {
+    ...Address
+  }
+  destinationAddress {
+    ...Address
+  }
+  shippingMethod {
+    ...ShippingMethod
+  }
+  orderShipmentLineItems(first: 100) {
+    nodes {
+      ...OrderShipmentLineItem
+    }
+  }
+}

@@ -1,0 +1,7 @@
+fragment FbBusinessAccount on FbBusinessAccount {
+  id
+  connectedAt
+  scopes
+  shopId
+  systemUserId
+}

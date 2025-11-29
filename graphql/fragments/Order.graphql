@@ -1,0 +1,42 @@
+fragment Order on Order {
+  id
+  orderNumber
+  customerId
+  currency
+  paid
+  closed
+  closedAt
+  email
+  phone
+  refundedTotal {
+    ...Money
+  }
+  salesTaxTotal {
+    ...Money
+  }
+  currentSalesTaxTotal {
+    ...Money
+  }
+  shippingTotal {
+    ...Money
+  }
+  subtotal {
+    ...Money
+  }
+  currentSubtotal {
+    ...Money
+  }
+  total {
+    ...Money
+  }
+  currentTotal {
+    ...Money
+  }
+  payments {
+    nodes {
+      ...Payment
+    }
+  }
+  createdAt
+  updatedAt
+}

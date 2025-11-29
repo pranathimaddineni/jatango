@@ -1,0 +1,16 @@
+query Variant($variantId: ID!) {
+  variant(id: $variantId) {
+    id
+    quantity {
+      available
+      reserved
+      total
+    }
+    prices {
+      basePrice
+      price
+      retailPrice
+      salePrice
+    }
+  }
+}

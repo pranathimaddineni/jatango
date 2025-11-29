@@ -1,0 +1,13 @@
+query SearchShops($query: String!, $first: Int = 15, $cursor: String) {
+  searchShops(query: $query, first: $first, after: $cursor) {
+    edges {
+      node {
+        ...Shop
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}

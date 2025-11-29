@@ -1,0 +1,10 @@
+fragment FbPageLives on FbPage {
+  id
+  name
+  category
+  lives(status: [LIVE]) {
+    nodes {
+      ...FbLive
+    }
+  }
+}

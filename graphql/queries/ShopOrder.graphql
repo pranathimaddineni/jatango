@@ -1,0 +1,64 @@
+query ShopOrder($id: ID!) {
+  shopOrder(id: $id) {
+    ...ShopOrderDetails
+    referenceNumber
+    orderPackages(order: { createdAt: ASC }) {
+      nodes {
+        id
+        status
+        orderFulfilmentLineItems {
+          id
+          status
+          quantity
+        }
+        shippingLabelPriceMoney {
+          amount
+          currency
+        }
+        shopOrderId
+        estimatedDeliveryDate
+        shipmentTrackingId
+        orderId
+        shippingProvider
+        currency
+        shippingLabelUrl
+        deliveryDays
+        packingSlipUrl
+        shippingUserPackage {
+          id
+          shippingProviderObjectId
+          dimensions {
+            length
+            width
+            height
+            unit
+          }
+          name
+        }
+        shippingCarrierPackage {
+          id
+          packageType
+          dimensions {
+            length
+            width
+            height
+            unit
+          }
+          name
+        }
+        primaryWeight {
+          value
+          unit
+        }
+        secondaryWeight {
+          value
+          unit
+        }
+        totalWeight {
+          value
+          unit
+        }
+      }
+    }
+  }
+}

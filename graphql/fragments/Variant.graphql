@@ -1,0 +1,39 @@
+# import Prices from './Prices.graphql'
+# import InventoryItem from './InventoryItem.graphql'
+# import TaxCategory from './TaxCategory.graphql'
+# import ShippingProfile from './ShippingProfile.graphql'
+
+fragment Variant on Variant {
+  id
+  productId
+  defaultImageId
+  createdAt
+  updatedAt
+  defaultImageId
+  archived
+  defaultImage {
+    ...Image
+  }
+  optionValues {
+    nodes {
+      ...OptionValue
+    }
+  }
+  prices {
+    ...Prices
+  }
+  quantity {
+    ...Quantity
+  }
+  inventoryItem {
+    ...InventoryItem
+  }
+  taxCategoryId
+  taxCategory {
+    ...TaxCategory
+  }
+  shippingProfileId
+  shippingProfile {
+    ...ShippingProfile
+  }
+}

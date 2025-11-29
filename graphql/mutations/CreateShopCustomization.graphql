@@ -1,0 +1,16 @@
+mutation CreateShopCustomization($input: CreateShopCustomizationInput!) {
+  createShopCustomization(input: $input) {
+    shopCustomization {
+      shopCoverPhotoId
+      shopDescription
+      shopCoverPhoto {
+         id
+      }
+      shopProfileImageId
+      shopProfileImage {
+        id
+      }
+    }
+  
+  }
+}

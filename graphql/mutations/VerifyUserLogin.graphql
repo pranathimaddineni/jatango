@@ -1,0 +1,8 @@
+mutation VerifyUserLogin($input: VerifyUserLoginInput!) {
+  verifyUserLogin(input: $input) {
+    verifyLoginResponse {
+      message
+      success
+    }
+  }
+}

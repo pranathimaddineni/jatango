@@ -1,0 +1,14 @@
+fragment User on User {
+  id
+  email
+  name
+  phone
+  photoUrl
+  createdAt
+  updatedAt
+  userDemographics {
+    id
+    dateOfBirth
+    gender
+  }
+}

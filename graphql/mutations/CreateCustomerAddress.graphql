@@ -1,0 +1,23 @@
+mutation CreateCustomerAddress($input: CreateCustomerAddressInput!) {
+  createCustomerAddress(input: $input) {
+    customerAddress {
+      ...CustomerAddress
+    }
+    errors {
+      ...Error
+      ... on InvalidAddressError {
+        errors {
+          code
+          message
+          field
+        }
+        address {
+          ...Address
+        }
+        matchedAddress {
+          ...Address
+        }
+      }
+    }
+  }
+}

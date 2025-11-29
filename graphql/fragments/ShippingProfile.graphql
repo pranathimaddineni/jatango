@@ -1,0 +1,5 @@
+fragment ShippingProfile on ShippingProfile {
+  id
+  shopId
+  name
+}

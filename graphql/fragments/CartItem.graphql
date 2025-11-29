@@ -1,0 +1,15 @@
+fragment CartItem on CartItem {
+  id
+  cartId
+  quantity
+  variantId
+  expiresAt
+  variant {
+    ...VariantDetails
+  }
+  customizations {
+    nodes {
+      ...CartItemCustomization
+    }
+  }
+}

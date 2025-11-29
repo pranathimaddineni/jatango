@@ -1,0 +1,15 @@
+<svg width="104" height="104" viewBox="0 0 104 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Image">
+<g clip-path="url(#clip0_6214_4667)">
+<rect width="104" height="104" rx="52" fill="#B8BBD1"/>
+<path id="Subtract" fill-rule="evenodd" clip-rule="evenodd" d="M33.9015 63.5144C19.7649 70.2753 10 84.7101 10 101.426C10 124.622 28.804 143.426 52 143.426C75.196 143.426 94 124.622 94 101.426C94 84.4953 83.9824 69.9046 69.5512 63.2576C64.8167 67.5925 58.5093 70.2376 51.5841 70.2376C44.7967 70.2376 38.6028 67.6968 33.9015 63.5144Z" fill="#F7F5FC"/>
+<ellipse id="Ellipse 3" cx="51.5" cy="44" rx="21.5" ry="22" fill="#F7F5FC"/>
+</g>
+<rect x="0.5" y="0.5" width="103" height="103" rx="51.5" stroke="#A0A3BD"/>
+</g>
+<defs>
+<clipPath id="clip0_6214_4667">
+<rect width="104" height="104" rx="52" fill="white"/>
+</clipPath>
+</defs>
+</svg>

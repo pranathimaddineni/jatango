@@ -1,0 +1,10 @@
+mutation CreateOption($input: CreateOptionInput!) {
+  createOption(input: $input) {
+    option {
+      ...Option
+    }
+    errors {
+      ...Error
+    }
+  }
+}

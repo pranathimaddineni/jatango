@@ -1,0 +1,8 @@
+mutation RemoveItemFromCartPos($input: RemoveItemFromCartPosInput!) {
+  removeItemFromCartPos(input: $input) {
+    cartItem {
+      ...CartItem
+    }
+  }
+}
+

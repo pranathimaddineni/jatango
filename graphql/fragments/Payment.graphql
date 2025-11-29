@@ -1,0 +1,26 @@
+fragment Payment on Payment {
+  id
+  status
+  errorCode
+  cardDeclineCode
+  amount {
+    ...Money
+  }
+  salesTaxAmount {
+    ...Money
+  }
+  shippingAmount {
+    ...Money
+  }
+  applicationFee {
+    ...Money
+  }
+  paymentProviderFee {
+    ...Money
+  }
+  createdAt
+  ... on StripePayment {
+    stripePaymentIntentId
+    clientSecret
+  }
+}

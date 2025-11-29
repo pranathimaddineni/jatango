@@ -1,0 +1,10 @@
+mutation UpdateCheckout($input: UpdateCheckoutInput!) {
+  updateCheckout(input: $input) {
+    checkout {
+      ...Checkout
+    }
+    errors {
+      ...Error
+    }
+  }
+}

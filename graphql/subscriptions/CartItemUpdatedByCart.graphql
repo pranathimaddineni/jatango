@@ -1,0 +1,5 @@
+subscription CartItemUpdatedByCart($cartId: ID!) {
+  cartItemUpdatedByCart(cartId: $cartId) {
+    ...CartItem
+  }
+}

@@ -1,0 +1,81 @@
+fragment Shop on Shop {
+  id
+  name
+  legalBusinessName
+  slug
+  contactEmail
+  phone
+  description
+    shopUsers {
+    nodes {
+      role
+      user {
+        name
+        photoUrl
+      }
+    }
+  }
+  fbPageAccessToken
+  fbPageId
+  archived
+  shopSetupLastCompleted
+  defaultShippingProfileId
+  defaultShopLocationId
+  isActive
+  isSellerGuideLinesAccepted
+  shopType
+  isSameAsSeller
+  isCarierTnCAccepted
+  address {
+    ...Address
+  }
+  shopOrders {
+    nodes {
+      orderLineItems {
+        nodes {
+          quantity
+        }
+    }
+  }
+  }
+  shopCategories {
+    nodes {
+      category {
+        ...Category
+      }
+    }
+  }
+  shopShoppingCategories {
+    nodes {
+      shoppingCategory {
+        id
+        name
+      }
+      shoppingCategoryId
+    }
+  }
+  shopLocations {
+    nodes {
+      isBillingAddress
+      isShippingAddress
+      isContactAddress
+      address {
+        ...Address
+      }
+    }
+  }
+  shopCustomizations {
+    id
+    shopCoverPhoto {
+      id
+      originalSrc
+    }
+    shopProfileImage {
+      id
+      originalSrc
+    }
+    createdAt
+    updatedAt
+    shopDescription
+  }
+}

@@ -1,0 +1,12 @@
+mutation SendConfirmationEmailToCustomerPOS($input: SendConfirmationEmailToCustomerPOSInput!) {
+  sendConfirmationEmailToCustomerPOS(input: $input) {
+    order {
+      ...Order
+    }
+    errors {
+      ... on CustomerEmailRequiredError {
+        message
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+query FbBusinessAccountLivesByShop($shopId: ID!) {
+  fbBusinessAccountByShop(shopId: $shopId) {
+    ...FbBusinessAccount
+    pages {
+      nodes {
+        ...FbPageLives
+      }
+    }
+  }
+}

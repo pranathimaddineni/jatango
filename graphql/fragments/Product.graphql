@@ -1,0 +1,29 @@
+fragment Product on Product {
+  id
+  name
+  slug
+  description
+  categoryId
+  shop {
+    id
+    slug
+  }
+  category {
+    ...Category
+  }
+  quantity {
+    ...Quantity
+  }
+  productPrices {
+    ...ProductPrices
+  }
+  defaultImage {
+    ...Image
+  }
+  defaultVariantId
+  shopId
+  slug
+  status
+  createdAt
+  updatedAt
+}

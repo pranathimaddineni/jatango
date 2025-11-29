@@ -1,0 +1,9 @@
+# import PaymentAccount from '../fragments/PaymentAccount.graphql'
+
+query ShopPaymentAccountsBySlug($slug: String!) {
+  paymentAccountsByShopSlug(slug: $slug) {
+    nodes {
+      ...PaymentAccount
+    }
+  }
+}

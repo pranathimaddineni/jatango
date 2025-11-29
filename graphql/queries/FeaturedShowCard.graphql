@@ -1,0 +1,5 @@
+query FeaturedShowCardRefresh($id: ID!) {
+  showCard(id: $id) {
+    ...FeaturedShowCard
+  }
+}

@@ -1,0 +1,7 @@
+mutation AddOrUpdateUserShoppingSubcategories($input: AddOrUpdateUserShoppingSubcategoriesInput!) {
+  addOrUpdateUserShoppingSubcategories(input: $input) {
+    userShoppingSubcategory {
+      id
+    }
+  }
+}

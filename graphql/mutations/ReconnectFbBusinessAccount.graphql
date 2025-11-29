@@ -1,0 +1,12 @@
+mutation ReconnectFbBusinessAccount($input: ReconnectFbBusinessAccountInput!) {
+  reconnectFbBusinessAccount(input: $input) {
+    fbBusinessAccount {
+      ...FbBusinessAccount
+    }
+    errors {
+      ... on Error {
+        message
+      }
+    }
+  }
+}

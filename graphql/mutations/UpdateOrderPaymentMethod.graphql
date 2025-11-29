@@ -1,0 +1,29 @@
+mutation updateOrderPaymentMethod($input: UpdateOrderPaymentMethodInput!) {
+  updateOrderPaymentMethod(input: $input) {
+    order {
+      id
+      customerId
+      email
+      total {
+        amount
+        currency
+      }
+      shippingTotal {
+        amount
+        currency
+      }
+      salesTaxTotal {
+        amount
+        currency
+      }
+      payments {
+        nodes {
+          id
+          customerPaymentMethod {
+            id
+          }
+        }
+      }
+    }
+  }
+}

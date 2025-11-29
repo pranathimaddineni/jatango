@@ -1,0 +1,12 @@
+mutation DisconnectFbBusinessAccount($input: DisconnectFbBusinessAccountInput!) {
+  disconnectFbBusinessAccount(input: $input) {
+    fbBusinessAccount {
+      ...FbBusinessAccount
+    }
+    errors {
+      ... on Error {
+        message
+      }
+    }
+  }
+}

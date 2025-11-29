@@ -1,0 +1,20 @@
+query SearchProductsByShop($shopId: ID!, $query: String!, $first: Int = 15, $cursor: String) {
+  searchProductsByShop(
+    shopId: $shopId
+    query: $query
+    filter: {status: {eq: PUBLISHED}}
+    order: { updatedAt: DESC }
+    first: $first
+    after: $cursor
+  ) {
+    edges {
+      node {
+        ...Product
+      }
+      cursor
+    }
+    pageInfo {
+      ...PageInfo
+    }
+  }
+}
